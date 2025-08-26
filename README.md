@@ -1,8 +1,21 @@
-# React + Vite
+# Chat Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Bu harika ve eğlenceli proje, Firebase entegrasyonunu öğrenmek ve pekiştirmek için oluşturuldu.
 
-Currently, two official plugins are available:
+# Özellikler
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+✅ Güvenli erişim için Giriş ve Çıkış işlevi
+
+✅ Gönderen ve alıcının açıkça tanımlandığı gerçek zamanlı mesajlaşma
+
+✅ Farklı sohbet gruplarına katılmak için oda seçimi
+
+✅ Katılımcıları ayırt etmek için kullanıcı adları farklı renklerde görüntülenir
+
+✅ Verimli veri işleme için "where" ve "sortBy" kullanılarak Firebase entegrasyonu
+
+# Ekran Kaydı
+Projenin nasıl göründüğüne dair bir fikir edinmek için aşağıdaki gif'e göz atabilirsiniz
+
+![chat-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/d663cbf4-8a8e-4976-ae1c-643d3d40f83e)
+
